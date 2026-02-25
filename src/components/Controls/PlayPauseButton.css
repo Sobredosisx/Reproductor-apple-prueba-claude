@@ -1,0 +1,40 @@
+.play-pause-button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #e53935, #c62828);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: all 0.2s ease;
+  box-shadow:
+    0 4px 15px rgba(229, 57, 53, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.play-pause-button:hover {
+  transform: scale(1.08);
+  box-shadow:
+    0 6px 20px rgba(229, 57, 53, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.play-pause-button:active {
+  transform: scale(0.95);
+}
+
+.play-pause-button.playing {
+  background: linear-gradient(145deg, #43a047, #2e7d32);
+  box-shadow:
+    0 4px 15px rgba(67, 160, 71, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.play-pause-button.playing:hover {
+  box-shadow:
+    0 6px 20px rgba(67, 160, 71, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}

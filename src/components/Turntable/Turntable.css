@@ -1,0 +1,19 @@
+.turntable-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1000px;
+}
+
+.turntable-inner {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.turntable-inner:hover {
+  transform: scale(1.02);
+}
+
+.turntable-inner:active {
+  transform: scale(0.99);
+}
